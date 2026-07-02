@@ -78,8 +78,7 @@ Atualmente na **Base2 Tecnologia**, liderando o design de APIs de alta performan
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=danhpaiva&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=c0bdff&icon_color=2d2a6e&text_color=ffffff&border_color=2d2a6e&hide_border=false&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danhpaiva&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=c0bdff&text_color=ffffff&border_color=2d2a6e&langs_count=6" />
+<img src="./github-metrics.svg" width="100%" alt="GitHub metrics" />
 
 </div>
 
