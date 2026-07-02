@@ -74,22 +74,6 @@ Atualmente na **Base2 Tecnologia**, liderando o design de APIs de alta performan
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="./github-metrics.svg" width="100%" alt="GitHub metrics" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=danhpaiva&theme=tokyonight&background=0d1117&ring=2d2a6e&fire=c0bdff&currStreakLabel=c0bdff&border=2d2a6e" />
-
-</div>
-
----
-
 ## 📂 Repositórios por categoria
 
 **Por linguagem**
