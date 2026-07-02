@@ -33,44 +33,44 @@ Atualmente na **Base2 Tecnologia**, liderando o design de APIs de alta performan
 
 **Backend & Frameworks**
 
-![.NET](https://img.shields.io/badge/.NET_10-2d2a6e?style=for-the-badge&logo=dotnet&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-2d2a6e?style=for-the-badge&logo=csharp&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET_Core-2d2a6e?style=for-the-badge&logo=dotnet&logoColor=white)
-![Dapper](https://img.shields.io/badge/Dapper-2d2a6e?style=for-the-badge&logo=nuget&logoColor=white)
+[![.NET](https://img.shields.io/badge/.NET_10-2d2a6e?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![C#](https://img.shields.io/badge/C%23-2d2a6e?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
+[![ASP.NET](https://img.shields.io/badge/ASP.NET_Core-2d2a6e?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/apps/aspnet)
+[![Dapper](https://img.shields.io/badge/Dapper-2d2a6e?style=for-the-badge&logo=nuget&logoColor=white)](https://github.com/DapperLib/Dapper)
 
 **Cloud & DevOps**
 
-![AWS](https://img.shields.io/badge/AWS-2d2a6e?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-2d2a6e?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2d2a6e?style=for-the-badge&logo=docker&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2d2a6e?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-2d2a6e?style=for-the-badge&logo=linux&logoColor=white)
+[![AWS](https://img.shields.io/badge/AWS-2d2a6e?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
+[![Azure](https://img.shields.io/badge/Azure-2d2a6e?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
+[![Docker](https://img.shields.io/badge/Docker-2d2a6e?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![CI/CD](https://img.shields.io/badge/CI%2FCD-2d2a6e?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Linux](https://img.shields.io/badge/Linux-2d2a6e?style=for-the-badge&logo=linux&logoColor=white)](https://www.linux.org/)
 
 **Banco de Dados**
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-2d2a6e?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-2d2a6e?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-2d2a6e?style=for-the-badge&logo=redis&logoColor=white)
+[![SQL Server](https://img.shields.io/badge/SQL_Server-2d2a6e?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
+[![MongoDB](https://img.shields.io/badge/MongoDB-2d2a6e?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![Redis](https://img.shields.io/badge/Redis-2d2a6e?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
 
 **Mensageria & Eventos**
 
-![Kafka](https://img.shields.io/badge/Apache_Kafka-2d2a6e?style=for-the-badge&logo=apachekafka&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-2d2a6e?style=for-the-badge&logo=rabbitmq&logoColor=white)
+[![Kafka](https://img.shields.io/badge/Apache_Kafka-2d2a6e?style=for-the-badge&logo=apachekafka&logoColor=white)](https://kafka.apache.org/)
+[![RabbitMQ](https://img.shields.io/badge/RabbitMQ-2d2a6e?style=for-the-badge&logo=rabbitmq&logoColor=white)](https://www.rabbitmq.com/)
 
 **Arquitetura & Qualidade**
 
-![Microservices](https://img.shields.io/badge/Microserviços-2d2a6e?style=for-the-badge&logo=buffer&logoColor=white)
-![TDD](https://img.shields.io/badge/TDD-2d2a6e?style=for-the-badge&logo=testinglibrary&logoColor=white)
-![DDD](https://img.shields.io/badge/DDD-2d2a6e?style=for-the-badge&logo=buffer&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-2d2a6e?style=for-the-badge&logo=sonarqube&logoColor=white)
+[![Microservices](https://img.shields.io/badge/Microserviços-2d2a6e?style=for-the-badge&logo=buffer&logoColor=white)](https://martinfowler.com/articles/microservices.html)
+[![TDD](https://img.shields.io/badge/TDD-2d2a6e?style=for-the-badge&logo=testinglibrary&logoColor=white)](https://en.wikipedia.org/wiki/Test-driven_development)
+[![DDD](https://img.shields.io/badge/DDD-2d2a6e?style=for-the-badge&logo=buffer&logoColor=white)](https://www.domainlanguage.com/ddd/)
+[![SonarQube](https://img.shields.io/badge/SonarQube-2d2a6e?style=for-the-badge&logo=sonarqube&logoColor=white)](https://www.sonarsource.com/products/sonarqube/)
 
 **Outras linguagens**
 
-![Python](https://img.shields.io/badge/Python-2d2a6e?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-2d2a6e?style=for-the-badge&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-2d2a6e?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-2d2a6e?style=for-the-badge&logo=kotlin&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-2d2a6e?style=for-the-badge&logo=dart&logoColor=white)
+[![Python](https://img.shields.io/badge/Python-2d2a6e?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Go](https://img.shields.io/badge/Go-2d2a6e?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
+[![Java](https://img.shields.io/badge/Java-2d2a6e?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2d2a6e?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Dart](https://img.shields.io/badge/Dart-2d2a6e?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev/)
 
 ---
 
