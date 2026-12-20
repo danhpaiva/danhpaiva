@@ -21,7 +21,7 @@
 
 Engenheiro de Software especializado em **Arquitetura de Sistemas Distribuídos**, com **7+ anos de experiência** construindo soluções escaláveis e resilientes.
 
-Atualmente na **Base2 Tecnologia**, liderando o design de APIs de alta performance integradas à AWS. <br>
+Com experiencia desenvolvendo o design de APIs de alta performance integradas à AWS. <\br>
 Em paralelo, atuo como **professor universitário** no Centro Universitário Una.
 
 - 🏙️ Belo Horizonte, Minas Gerais, Brasil
