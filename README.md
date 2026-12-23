@@ -34,7 +34,7 @@ Em paralelo, atuo como **professor universitário** no Centro Universitário Una
 
 **Backend & Frameworks**
 
-[![.NET](https://img.shields.io/badge/.NET_10-2d2a6e?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![.NET](https://img.shields.io/badge/.NET_11-2d2a6e?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![C#](https://img.shields.io/badge/C%23-2d2a6e?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 [![ASP.NET](https://img.shields.io/badge/ASP.NET_Core-2d2a6e?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/apps/aspnet)
 [![Dapper](https://img.shields.io/badge/Dapper-2d2a6e?style=for-the-badge&logo=nuget&logoColor=white)](https://github.com/DapperLib/Dapper)
