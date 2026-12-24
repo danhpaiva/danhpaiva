@@ -25,8 +25,8 @@ Com experiencia desenvolvendo o design de APIs de alta performance integradas à
 Em paralelo, atuo como **professor universitário** no Centro Universitário Una.
 
 - 🏙️ Belo Horizonte, Minas Gerais, Brasil
-- 🟢 Disponível — aberto a remoto/híbrido e relocação
-- 🎓 Especialista em Arquitetura de Software Distribuído — PUC Minas
+- 🟢 Disponível / remoto/híbrido e relocação
+- 🎓 Especialista em Arquitetura de Software Distribuído / PUC Minas
 
 ---
 
